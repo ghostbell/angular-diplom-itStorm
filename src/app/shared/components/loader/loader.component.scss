@@ -1,0 +1,17 @@
+.loader {
+
+  svg {
+    animation: load 1.6s infinite ease;
+    width: 64px;
+  }
+}
+
+
+@keyframes load {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

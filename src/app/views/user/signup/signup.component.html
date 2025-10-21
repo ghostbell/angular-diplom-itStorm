@@ -1,0 +1,41 @@
+<section class="signup">
+  <div class="container">
+    <div class="signup-form" [formGroup]="signUpForm">
+      <div class="signup-form-title">Регистрация на сайте</div>
+
+      <form class="signup-form-block">
+        <input type="text" class="signup-form-block-input input"
+               formControlName="name"
+               [ngStyle]="{'border-color': signUpForm.get('name')?.invalid
+                 && (signUpForm.get('name')?.dirty || signUpForm.get('name')?.touched) ? 'red' : ''}"
+               placeholder="Ваше имя">
+        <input type="email" class="signup-form-block-input input"
+               formControlName="email"
+               [ngStyle]="{'border-color': signUpForm.get('email')?.invalid
+                 && (signUpForm.get('email')?.dirty || signUpForm.get('email')?.touched) ? 'red' : ''}"
+               placeholder="Электронная почта">
+        <input type="password" class="signup-form-block-input input"
+               formControlName="password"
+               [ngStyle]="{'border-color': signUpForm.get('password')?.invalid
+                 && (signUpForm.get('password')?.dirty || signUpForm.get('password')?.touched) ? 'red' : ''}"
+               placeholder="Пароль">
+
+        <div class="agree">
+          <input id="agree" type="checkbox" formControlName="agree">
+          <label for="agree">Я принимаю <a href="/politics#conditions" target="_blank">условия пользовательского соглашения</a>
+            и даю <a href="/politics#agreement" target="_blank">согласие на обработку персональных данных</a>.</label>
+        </div>
+
+        <button class="button signup-form-button" (click)="signup()">
+          Зарегистрироваться
+        </button>
+
+        <div class="signup-form-link">Уже есть аккаунт? <a routerLink="/login">Войдите</a></div>
+      </form>
+    </div>
+
+    <div class="signup-image">
+      <img src="/assets/images/signup.png" alt="Sign up image">
+    </div>
+  </div>
+</section>

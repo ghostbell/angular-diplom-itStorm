@@ -1,0 +1,52 @@
+@import "../../../assets/styles/variables";
+@import "../../../assets/styles/mixins";
+
+ol {
+  counter-reset: item;
+  list-style: none;
+  padding-left: 1em;
+}
+
+li {
+  display: block;
+  counter-increment: item;
+  margin-bottom: 0.3em;
+}
+
+li::before {
+  content: counters(item, ".") ". ";
+}
+
+.politics {
+  padding: 60px 0 120px;
+
+  .container {
+    .politics-title {
+      @include title-lora-38;
+      margin-bottom: 40px;
+    }
+
+    .politics-content {
+      .politics-content-block {
+        margin-bottom: 20px;
+        margin-top: 20px;
+
+        .politics-content-block-subtitle {
+          @include name-montserrat-20;
+        }
+
+        > ol {
+          padding-left: 0;
+
+          ol {
+            margin-top: 10px;
+
+            li {
+              margin-top: 10px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

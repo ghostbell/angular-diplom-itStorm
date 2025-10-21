@@ -1,0 +1,510 @@
+@import "../../../assets/styles/variables";
+@import "../../../assets/styles/mixins";
+
+.main {
+  .container {
+    .offers-carousel {
+      position: relative;
+
+      .offer {
+        width: 100%;
+        height: 500px;
+        position: relative;
+
+        .offer-main {
+          position: relative;
+          overflow: hidden;
+          height: 100%;
+          padding-top: 100px;
+          padding-bottom: 98px;
+          padding-left: 80px;
+          box-sizing: border-box;
+
+          &::before {
+            content: '';
+            border-radius: 50%;
+            background: #b9d5fd;
+            position: absolute;
+            width: 1404px;
+            height: 1404px;
+            top: -702px;
+            left: -702px;
+            z-index: -1;
+          }
+
+          .offer-main-tag {
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: $light-blue-color;
+          }
+
+          .offer-main-text {
+            max-width: 576px;
+            margin-bottom: 40px;
+
+            .offer-main-text-title {
+              font-family: 'Lora', sans-serif;
+              font-weight: 400;
+              font-size: 50px;
+              line-height: 130%;
+              color: #FFFFFF;
+
+              span {
+                color: $light-blue-color;
+              }
+            }
+
+            .offer-main-text-description {
+              font-size: 24px;
+              line-height: 130%;
+              color: #FFFFFF;
+              margin-top: 20px;
+              max-width: 456px;
+            }
+          }
+
+          .offer-main-button {
+            width: 163px;
+          }
+        }
+
+        .offer-image {
+          width: 750px;
+          height: 500px;
+          background-position: center;
+          background-size: cover;
+          position: absolute;
+          right: 0;
+          top: 0;
+          z-index: -2;
+        }
+      }
+
+      .offers-carousel-arrows {
+        position: absolute;
+        top: calc(50% - 16px);
+        width: 100%;
+        z-index: 1;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 11px;
+        box-sizing: border-box;
+        cursor: pointer;
+      }
+
+      ::ng-deep .owl-dots {
+        position: absolute;
+        bottom: 20px;
+        display: flex;
+        gap: 20px;
+        margin-top: 0;
+        left: calc(50% - 35px);
+
+        .owl-dot {
+          border-radius: 50%;
+
+          span {
+            margin: 0;
+            border: 1px solid #FFFFFF;
+            background-color: transparent;
+            box-sizing: border-box;
+          }
+
+          &.active {
+            background-color: #FFFFFF;
+          }
+        }
+      }
+    }
+
+    .services {
+      padding: 120px 0;
+
+      .services-title {
+        @include title-lora-38;
+        margin-bottom: 40px;
+      }
+
+      .services-items {
+        display: flex;
+        gap: 26px;
+
+        .services-item {
+          max-width: 290px;
+
+          .services-item-name {
+            @include name-montserrat-20;
+            margin-bottom: 10px;
+            margin-top: 15px;
+          }
+
+          .services-item-description {
+            line-height: 130%;
+            color: $dark-blue-color;
+            height: 91px;
+          }
+
+          .services-item-extra {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 15px;
+
+            .services-item-extra-price {
+              font-weight: 600;
+              font-size: 20px;
+              color: $light-blue-color;
+            }
+
+            .services-item-extra-button {
+              width: 163px;
+            }
+          }
+        }
+      }
+    }
+
+    .about {
+      display: flex;
+      justify-content: space-between;
+
+      .about-main {
+        max-width: 712px;
+
+        .about-main-title {
+          @include title-lora-38;
+          margin-bottom: 20px;
+        }
+
+        .about-main-description {
+          line-height: 130%;
+          color: #1E1A2B;
+          margin-bottom: 40px;
+
+          span {
+            font-weight: 500;
+          }
+        }
+
+        .about-main-advantages {
+          .about-main-advantages-title {
+            font-family: 'Lora', sans-serif;
+            font-size: 26px;
+            color: $light-blue-color;
+            margin-bottom: 20px;
+          }
+
+          .about-main-advantages-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            .about-main-advantage-item {
+              max-width: 316px;
+              display: flex;
+              gap: 20px;
+
+              &:first-child {
+                margin-bottom: 20px;
+              }
+
+              .about-main-advantage-item-number {
+                font-family: 'Lora', sans-serif;
+                font-weight: 500;
+                font-size: 50px;
+                color: $light-blue-color;
+                position: relative;
+                padding-top: 12px;
+                padding-bottom: 13px;
+
+                &::before {
+                  position: absolute;
+                  content: '';
+                  width: 40px;
+                  height: 40px;
+                  border-radius: 50%;
+                  background: #B9D5FD;
+                  bottom: 17px;
+                  z-index: -1;
+                  left: calc(50% - 20px);
+                }
+              }
+
+              .about-main-advantage-item-description {
+                line-height: 130%;
+                color: #1E1A2B;
+
+                span {
+                  font-weight: 500;
+                }
+              }
+
+
+              &:nth-child(2) .about-main-advantage-item-number::before {
+                bottom: 36px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .popular-articles {
+      padding-bottom: 120px;
+      padding-top: 120px;
+
+      .popular-articles-title {
+        @include title-lora-38;
+        margin-bottom: 40px;
+      }
+
+      .popular-articles-items {
+        display: flex;
+        gap: 24px;
+
+        .popular-articles-item {
+          position: relative;
+          max-width: 292px;
+
+          .popular-articles-item-main {
+            height: 530px;
+            margin-bottom: 20px;
+
+            .popular-articles-item-main-image {
+              border-radius: 5px;
+              width: 291px;
+              height: 291px;
+              background-position: center;
+              background-size: cover;
+              margin-bottom: 15px;
+            }
+
+            .popular-articles-item-main-name {
+              @include name-montserrat-20;
+              line-height: 130%;
+              margin-bottom: 20px;
+            }
+
+            .popular-articles-item-main-description {
+              line-height: 130%;
+              color: $dark-blue-color;
+            }
+          }
+
+          .popular-articles-item-more {
+            font-size: 16px;
+            text-decoration: underline;
+            color: $light-blue-color;
+          }
+
+          .popular-articles-item-tag {
+            position: absolute;
+            top: 10px;
+            right: 9px;
+            padding: 10px 18px;
+            background: #FFFFFF;
+            font-size: 11px;
+            text-align: center;
+            color: $light-blue-color;
+            border-radius: 5px;
+          }
+        }
+      }
+
+      .popular-articles-link {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 14px;
+        margin-top: 40px;
+        font-weight: 500;
+        font-size: 20px;
+        color: $light-blue-color;
+      }
+    }
+
+    .reviews {
+      padding-bottom: 120px;
+
+      .reviews-title {
+        @include title-lora-38;
+        margin-bottom: 20px;
+      }
+
+      .reviews-carousel {
+        position: relative;
+
+        .review {
+          padding: 30px;
+          border: 2px solid $light-blue-color;
+          border-radius: 5px;
+
+          .review-user {
+            display: flex;
+            align-items: center;
+            gap: 26px;
+
+            .review-user-image {
+              width: 60px;
+            }
+
+            .review-user-name {
+              font-weight: 600;
+              font-size: 18px;
+              color: $light-blue-color;
+            }
+          }
+
+          .review-text {
+            margin-top: 15px;
+            font-size: 16px;
+            line-height: 140%;
+            color: $dark-blue-color;
+            height: 132px;
+            max-width: 336px;
+          }
+        }
+
+        .reviews-carousel-arrows {
+          position: absolute;
+          top: calc(50% - 11px);
+          left: -25px;
+          display: flex;
+          justify-content: space-between;
+          width: 1289px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .contacts {
+      display: flex;
+      gap: 26px;
+      padding-bottom: 120px;
+
+      .contacts-map iframe {
+        width: 607px;
+        height: 438px;
+        box-sizing: border-box;
+      }
+
+      .contacts-info {
+        max-width: 501px;
+
+        .contacts-info-title {
+          @include title-lora-38;
+          margin-bottom: 20px;
+        }
+
+        .contacts-info-blocks {
+          .contacts-info-block {
+            margin-bottom: 20px;
+
+            &:last-child {
+              margin-bottom: 0;
+            }
+
+            .contacts-info-block-name {
+              @include name-montserrat-20;
+              margin-bottom: 10px;
+            }
+
+            .contacts-info-block-text {
+              line-height: 130%;
+              color: $dark-blue-color;
+            }
+
+            .contacts-info-block-socials {
+              display: flex;
+              gap: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.thank-you-popup {
+  padding: 163px 0;
+
+  .thank-you-popup-button {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}
+
+.service-request-popup {
+  padding: 94px 0 86px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .service-request-popup-form {
+    max-width: 422px;
+
+    .services-list {
+      text-align: initial;
+
+      .hidden {
+        display: none;
+      }
+
+      .chosen-service {
+        cursor: pointer;
+
+        &.open {
+          margin-bottom: 0;
+          border-bottom-right-radius: 0;
+          border-bottom-left-radius: 0;
+        }
+
+        &.open ~ .services-list-hidden-items {
+          border: 2px solid $light-blue-color;
+          border-top: 0;
+          border-bottom-right-radius: 3px;
+          border-bottom-left-radius: 3px;
+          margin-bottom: 5px;
+
+          div {
+            padding: 16px;
+            cursor: pointer;
+
+            &:hover {
+              background-color: #f1f1f1;
+            }
+          }
+        }
+      }
+    }
+
+    .service-request-popup-form-button {
+      margin-top: 15px;
+      width: 100%;
+    }
+
+    .error-message {
+      padding: 10px 0;
+      color: #ff0000;
+    }
+  }
+}
+
+
+.consultation-popup {
+  padding: 95px 0 94px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .consultation-popup-form {
+    max-width: 422px;
+
+    .consultation-popup-form-button {
+      margin-top: 15px;
+      width: 100%;
+    }
+  }
+}

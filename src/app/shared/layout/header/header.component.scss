@@ -1,0 +1,60 @@
+@import "../../../../assets/styles/variables";
+
+.header {
+  padding-top: 40px;
+  padding-bottom: 40px;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+
+    .header-main,
+    .header-extra {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo {
+      margin-right: 100px;
+    }
+
+    .header-main-menu ul {
+      display: flex;
+      gap: 30px;
+      font-weight: 500;
+      font-size: 16px;
+      padding-left: 0;
+
+      a {
+        color: $dark-blue-color;
+
+        &.active-link {
+          color: $light-blue-color;
+        }
+      }
+    }
+
+    .header-extra-phone {
+      margin-right: 89px;
+      font-weight: 500;
+      font-size: 16px;
+      color: $light-blue-color;
+    }
+
+    .header-extra-profile {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      //width: 160px;
+      justify-content: flex-end;
+
+      font-weight: 500;
+      font-size: 16px;
+      color: $dark-blue-color;
+
+      a {
+        color: $dark-blue-color;
+      }
+    }
+  }
+}

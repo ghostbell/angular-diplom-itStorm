@@ -1,0 +1,72 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixins";
+
+.login {
+  padding-top: 106px;
+  padding-bottom: 92px;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+
+    .login-form {
+      max-width: 429px;
+      margin-top: 14px;
+
+      .login-form-title {
+        @include title-lora-36;
+        margin-bottom: 40px;
+      }
+
+      .login-form-block {
+        .password-block {
+          position: relative;
+
+          svg {
+            position: absolute;
+            top: calc(50% - 12px);
+            right: 20px;
+            cursor: pointer;
+          }
+
+          &.showPassword svg {
+            top: calc(50% - 14px);
+          }
+        }
+
+        .login-form-block-input {
+          padding: 17px 20px;
+        }
+
+        .agree {
+          margin-top: 5px;
+          display: flex;
+
+          input {
+            margin: 0 10px 0 0;
+          }
+
+          a {
+            text-decoration: underline;
+            color: $light-blue-color;
+          }
+        }
+
+        .login-form-button {
+          margin-top: 40px;
+          width: 100%;
+          margin-bottom: 10px;
+        }
+
+        .login-form-link {
+          color: $dark-blue-color;
+          font-family: 'Montserrat', sans-serif;
+
+          a {
+            color: $light-blue-color;
+          }
+        }
+      }
+    }
+  }
+}

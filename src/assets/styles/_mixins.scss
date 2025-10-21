@@ -1,0 +1,21 @@
+@import "variables";
+
+@mixin title-lora-36 {
+  font-family: 'Lora', sans-serif;
+  font-weight: 400;
+  font-size: 36px;
+  color: $light-blue-color;
+}
+
+@mixin title-lora-38 {
+  font-family: 'Lora', sans-serif;
+  font-weight: 400;
+  font-size: 38px;
+  color: $light-blue-color;
+}
+
+@mixin name-montserrat-20 {
+  font-weight: 500;
+  font-size: 20px;
+  color: $light-blue-color;
+}

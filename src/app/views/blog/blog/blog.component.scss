@@ -1,0 +1,201 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixins";
+
+.blog {
+  padding-top: 80px;
+  padding-bottom: 120px;
+
+  .container {
+    .blog-title {
+      @include title-lora-38;
+    }
+
+    .filters {
+      margin-bottom: 40px;
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+
+      .filters-applied {
+        display: flex;
+        gap: 24px;
+        max-width: 924px;
+        flex-wrap: wrap;
+
+        .filters-applied-item {
+          font-size: 16px;
+          color: $light-blue-color;
+          padding: 8px 20px;
+          border: 1px solid $light-blue-color;
+          background-color: transparent;
+          border-radius: 5px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          justify-content: space-between;
+
+          svg {
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+
+  .filters-dropdown {
+    // border without color
+    font-size: 16px;
+
+    .filters-dropdown-head {
+      display: flex;
+      align-items: center;
+      gap: 65px;
+      cursor: pointer;
+      padding: 12px 23px;
+
+      &.open {
+        background-color: #B9D5FD;
+        gap: 128px;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+
+        svg {
+          transform: rotate(180deg);
+        }
+      }
+
+      &:not(.open) ~ .filters-dropdown-items {
+        display: none;
+      }
+    }
+
+    .filters-dropdown-items {
+      padding: 12px 23px;
+      border: 1px solid #B9D5FD;
+      border-top: 0;
+      border-bottom-left-radius: 5px;
+      border-bottom-right-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+
+      .filters-dropdown-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        color: #BEBEBE;
+        cursor: pointer;
+
+        input[type='checkbox'] {
+          visibility: hidden;
+          position: absolute;
+          width: 100%;
+          top: 0;
+          left: 0;
+        }
+
+        span:last-of-type {
+          font-size: 24px;
+        }
+
+        &.active {
+          color: #071739;
+        }
+      }
+    }
+  }
+}
+
+.blog-articles {
+  display: flex;
+  gap: 40px 24px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+
+  .blog-article {
+    position: relative;
+    max-width: 292px;
+
+    .blog-article-main {
+      height: 530px;
+      margin-bottom: 20px;
+
+      .blog-article-main-image {
+        border-radius: 5px;
+        width: 291px;
+        height: 291px;
+        background-position: center;
+        background-size: cover;
+        margin-bottom: 15px;
+      }
+
+      .blog-article-main-name {
+        @include name-montserrat-20;
+        line-height: 130%;
+        margin-bottom: 20px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+        overflow: hidden;
+      }
+
+      .blog-article-main-description {
+        line-height: 130%;
+        color: $dark-blue-color;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 7;
+        overflow: hidden;
+      }
+    }
+
+    .blog-article-more {
+      font-size: 16px;
+      text-decoration: underline;
+      color: $light-blue-color;
+    }
+
+    .blog-article-tag {
+      position: absolute;
+      top: 10px;
+      right: 9px;
+      padding: 10px 18px;
+      background: #FFFFFF;
+      font-size: 11px;
+      text-align: center;
+      color: $light-blue-color;
+      border-radius: 5px;
+    }
+  }
+}
+
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  font-size: 20px;
+  color: $dark-blue-color;
+  line-height: 1;
+
+  .pagination-arrow {
+    cursor: pointer;
+
+    .disabled {
+      cursor: not-allowed;
+    }
+  }
+
+
+  .pagination-pages {
+    display: flex;
+    gap: 40px;
+
+    .pagination-page.active {
+      color: #B9D5FD;
+    }
+  }
+}
